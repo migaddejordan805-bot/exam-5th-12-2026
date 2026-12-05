@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Help Desk | UNEB UACE 2026 Candidate Support Portal</title>
+  <link rel="favicon" href="images/Untitled Design.png" rel="icon" type="image/png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header>
+    <h1>UNEB UACE 2026 Candidate Support Portal</h1>
+    <nav aria-label="Main navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="timetable.html">Timetable</a></li>
+        <li><a href="helpdesk.html" class="active">Help Desk</a></li>
+        <li><a href="resources.html">Resources</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <h2>Help Desk Enquiry Form</h2>
+      <p>Fields marked <span class="required">*</span> are compulsory.</p>
+
+     
+      <form action="https://formspree.io/f/YOUR_FORM_ID" method="post">
+
+        <label for="fullname">Full name <span class="required">*</span></label>
+        <input type="text" id="fullname" name="fullname" required minlength="3" placeholder="e.g. Akello Grace">
+
+        <label for="email">Email address <span class="required">*</span></label>
+        <input type="email" id="email" name="email" required placeholder="name@example.com">
+
+        <label for="phone">Telephone <span class="required">*</span>
+          <span class="hint">(e.g. 0772123456 or +256772123456)</span></label>
+        <input type="tel" id="phone" name="phone" required
+               pattern="(\+256|0)[0-9]{9}" title="Enter a Ugandan number such as 0772123456 or +256772123456">
+
+        
+        <label for="indexno">UACE index number <span class="required">*</span>
+          <span class="hint">(format U0123/045)</span></label>
+        <input type="text" id="indexno" name="indexno" required
+               pattern="U[0-9]{4}/[0-9]{3}" title="Format: capital U, four digits, a slash, then three digits. Example: U0123/045"
+               placeholder="U0123/045">
+
+        <label for="district">District <span class="required">*</span></label>
+        <select id="district" name="district" required>
+          <option value="">-- Select your district --</option>
+          <option value="Kampala">Kampala</option>
+          <option value="Gulu">Gulu</option>
+          <option value="Mbarara">Mbarara</option>
+          <option value="Mbale">Mbale</option>
+          <option value="Arua">Arua</option>
+          <option value="Jinja">Jinja</option>
+          <option value="Kabale">Kabale</option>
+        </select>
+
+        <fieldset>
+          <legend>Who is asking? <span class="required">*</span></legend>
+          <label><input type="radio" name="persontype" value="Candidate" required> Candidate</label>
+          <label><input type="radio" name="persontype" value="Parent"> Parent</label>
+          <label><input type="radio" name="persontype" value="School"> School</label>
+        </fieldset>
+
+        <fieldset>
+          <legend>Topic of enquiry (choose at least one)</legend>
+          <label><input type="checkbox" name="topic" value="Timetable"> Timetable</label>
+          <label><input type="checkbox" name="topic" value="Items allowed"> Items allowed in the room</label>
+          <label><input type="checkbox" name="topic" value="Malpractice"> Report malpractice</label>
+          <label><input type="checkbox" name="topic" value="Results"> Results</label>
+          <label><input type="checkbox" name="topic" value="Other"> Other</label>
+        </fieldset>
+
+        <label for="message">Your message <span class="required">*</span></label>
+        <textarea id="message" name="message" rows="5" required minlength="10"
+                  placeholder="Type your question here..."></textarea>
+
+        <input type="submit" value="Submit Enquiry">
+        <button type="reset">Clear Form</button>
+
+        
+        <button type="button" class="secondary"
+                onclick="window.open('https://uneb.ac.ug', '_blank', 'noopener')">UNEB SITE</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>Telephone: +256 414 000 000  | Email: <a href="mailto:helpdesk@example.ac.ug">helpdesk@example.ac.ug</a></p>
+    <address>Uganda National Examinations Board, Ntinda, Kampala, Uganda</address>
+    <p>&copy; 2026 UNEB UACE Candidate Support Portal. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
